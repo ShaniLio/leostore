@@ -1,0 +1,465 @@
+{
+  "settings": {
+    "name": "Leo Store",
+    "email": "faizan@gmail.com",
+    "phone": "+1 (555) 000-1234",
+    "currency": "USD ($)",
+    "address": "123 Business Ave, New York, NY 10001"
+  },
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "faizan@gmail.com",
+      "password": "$2b$10$R45IqGylVPScRV0l7TzfdOoP50KZLFoPw3A8MhQctgbY9k8QATQyW",
+      "role": "admin",
+      "createdAt": "2026-04-30T05:49:55.711Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S24",
+      "sku": "SAM-001",
+      "category": "Electronics",
+      "price": 999,
+      "stock": 8,
+      "description": "Latest flagship phone",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "3",
+      "name": "Levi's 501 Jeans",
+      "sku": "LEV-001",
+      "category": "Clothing",
+      "price": 59.99,
+      "stock": 75,
+      "description": "Classic straight jeans",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "4",
+      "name": "Apple AirPods Pro",
+      "sku": "APL-001",
+      "category": "Electronics",
+      "price": 249,
+      "stock": 5,
+      "description": "Noise cancelling earbuds",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "5",
+      "name": "Adidas Ultraboost",
+      "sku": "ADI-001",
+      "category": "Shoes",
+      "price": 180,
+      "stock": 32,
+      "description": "Performance running shoes",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "6",
+      "name": "Ray-Ban Aviator",
+      "sku": "RBN-001",
+      "category": "Accessories",
+      "price": 154,
+      "stock": 20,
+      "description": "Classic aviator sunglasses",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "7",
+      "name": "The Alchemist",
+      "sku": "BOK-001",
+      "category": "Books",
+      "price": 14.99,
+      "stock": 3,
+      "description": "Paulo Coelho bestseller",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "8",
+      "name": "Yoga Mat Premium",
+      "sku": "SPT-001",
+      "category": "Sports",
+      "price": 39.99,
+      "stock": 60,
+      "description": "Non-slip exercise mat",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "9",
+      "name": "Polo T-Shirt",
+      "sku": "CLT-002",
+      "category": "Clothing",
+      "price": 29.99,
+      "stock": 95,
+      "description": "Classic polo shirt",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "10",
+      "name": "Smart Watch Pro",
+      "sku": "ELC-002",
+      "category": "Electronics",
+      "price": 299,
+      "stock": 8,
+      "description": "Health & fitness tracker",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "7cd2dfff-902d-44a5-8667-c5308cf34ddc",
+      "name": "Jeweler ",
+      "sku": "ACC-2511",
+      "category": "Accessories",
+      "price": 100,
+      "stock": 97,
+      "description": "Good product",
+      "createdAt": "2026-04-30T12:06:12.511Z"
+    },
+    {
+      "id": "56c97018-7364-47a1-bdbc-e49a78778e36",
+      "name": "Cap",
+      "sku": "CLO-7097",
+      "category": "Clothing",
+      "price": 100,
+      "stock": 10,
+      "description": "Good product",
+      "createdAt": "2026-04-30T12:08:17.098Z"
+    },
+    {
+      "id": "fe0c1f1e-e854-4ec2-86c8-67a37092acc1",
+      "name": "Shoes",
+      "sku": "SHO-4844",
+      "category": "Shoes",
+      "price": 11,
+      "stock": 90,
+      "description": "Nike's Shoes",
+      "createdAt": "2026-05-04T06:31:04.846Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "3",
+      "firstName": "Muhammad",
+      "lastName": "Ali",
+      "email": "m.ali@outlook.com",
+      "phone": "+92 321 9876543",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "4",
+      "firstName": "Emily",
+      "lastName": "Chen",
+      "email": "emily.c@gmail.com",
+      "phone": "+1 555 876 5432",
+      "city": "Toronto",
+      "country": "Canada",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "5",
+      "firstName": "Omar",
+      "lastName": "Sheikh",
+      "email": "omar.s@hotmail.com",
+      "phone": "+971 50 123 4567",
+      "city": "Dubai",
+      "country": "UAE",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "6",
+      "firstName": "Fatima",
+      "lastName": "Malik",
+      "email": "fatima.m@gmail.com",
+      "phone": "+92 333 5555555",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "3a229fee-c06d-4bc5-b9c2-65f1ec35cf7d",
+      "firstName": "Muhammad",
+      "lastName": "Faizan",
+      "email": "abc@gmail.com",
+      "phone": "12345678999",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "createdAt": "2026-04-30T13:23:24.394Z"
+    },
+    {
+      "id": "6f373fff-ff78-481d-8d99-8ed69ede332a",
+      "firstName": "Hasnain",
+      "lastName": "Waseem",
+      "email": "Hs@gmail.com",
+      "phone": "11234567891",
+      "city": "Lahore City",
+      "country": "Pakistan",
+      "createdAt": "2026-05-01T10:12:23.474Z"
+    },
+    {
+      "id": "92785d1c-2dd9-433f-962c-0272507f917e",
+      "firstName": "Shani",
+      "lastName": "lio",
+      "email": "shanilio112@gmail.com",
+      "phone": "12345678901",
+      "city": "Lahore City",
+      "country": "Pakistan",
+      "createdAt": "2026-05-04T06:32:27.030Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-001",
+      "customerId": "1",
+      "productId": "1",
+      "quantity": 2,
+      "total": 259.98,
+      "status": "Delivered",
+      "date": "2025-04-10",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-002",
+      "customerId": "2",
+      "productId": "2",
+      "quantity": 1,
+      "total": 999,
+      "status": "Shipped",
+      "date": "2025-04-15",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-003",
+      "customerId": "3",
+      "productId": "8",
+      "quantity": 2,
+      "total": 79.98,
+      "status": "Processing",
+      "date": "2025-04-18",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-004",
+      "customerId": "4",
+      "productId": "4",
+      "quantity": 3,
+      "total": 747,
+      "status": "Pending",
+      "date": "2025-04-20",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-005",
+      "customerId": "5",
+      "productId": "2",
+      "quantity": 1,
+      "total": 999,
+      "status": "Delivered",
+      "date": "2025-04-22",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-006",
+      "customerId": "6",
+      "productId": "9",
+      "quantity": 2,
+      "total": 59.98,
+      "status": "Pending",
+      "date": "2025-04-25",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-007",
+      "customerId": "1",
+      "productId": "5",
+      "quantity": 1,
+      "total": 180,
+      "status": "Processing",
+      "date": "2025-04-26",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-008",
+      "customerId": "2",
+      "productId": "6",
+      "quantity": 2,
+      "total": 308,
+      "status": "Pending",
+      "date": "2025-04-28",
+      "createdAt": "2026-04-30T05:49:55.712Z"
+    },
+    {
+      "id": "ORD-009",
+      "customerId": "3",
+      "productId": "1",
+      "quantity": 1,
+      "total": 129.99,
+      "status": "Processing",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T07:37:31.975Z"
+    },
+    {
+      "id": "ORD-010",
+      "customerId": "a7f77a12-568e-4d20-adcc-4ba7dbcc94ee",
+      "productId": "2",
+      "quantity": 2,
+      "total": 1998,
+      "status": "Shipped",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T07:38:31.913Z"
+    },
+    {
+      "id": "ORD-011",
+      "customerId": "a7f77a12-568e-4d20-adcc-4ba7dbcc94ee",
+      "productId": "56c97018-7364-47a1-bdbc-e49a78778e36",
+      "quantity": 1,
+      "total": 100,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T12:09:20.809Z"
+    },
+    {
+      "id": "ORD-012",
+      "customerId": "a7f77a12-568e-4d20-adcc-4ba7dbcc94ee",
+      "productId": "56c97018-7364-47a1-bdbc-e49a78778e36",
+      "quantity": 9,
+      "total": 900,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T12:40:48.364Z"
+    },
+    {
+      "id": "ORD-013",
+      "customerId": "a7f77a12-568e-4d20-adcc-4ba7dbcc94ee",
+      "productId": "56c97018-7364-47a1-bdbc-e49a78778e36",
+      "quantity": 38,
+      "total": 3800,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T12:44:48.760Z"
+    },
+    {
+      "id": "ORD-014",
+      "customerId": "4",
+      "productId": "56c97018-7364-47a1-bdbc-e49a78778e36",
+      "quantity": 61,
+      "total": 6100,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T12:45:17.369Z"
+    },
+    {
+      "id": "ORD-015",
+      "customerId": "3",
+      "productId": "56c97018-7364-47a1-bdbc-e49a78778e36",
+      "quantity": 1,
+      "total": 100,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:20:26.859Z"
+    },
+    {
+      "id": "ORD-016",
+      "customerId": "3",
+      "productId": "f7631134-f2f6-4ed4-9b49-e3fc9103b92a",
+      "quantity": 2,
+      "total": 400,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:20:42.109Z"
+    },
+    {
+      "id": "ORD-017",
+      "customerId": "3",
+      "productId": "7cd2dfff-902d-44a5-8667-c5308cf34ddc",
+      "quantity": 2,
+      "total": 200,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:20:47.355Z"
+    },
+    {
+      "id": "ORD-018",
+      "customerId": "3",
+      "productId": "3",
+      "quantity": 1,
+      "total": 59.99,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:21:13.563Z"
+    },
+    {
+      "id": "ORD-019",
+      "customerId": "3",
+      "productId": "3",
+      "quantity": 1,
+      "total": 59.99,
+      "status": "Pending",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:21:34.068Z"
+    },
+    {
+      "id": "ORD-020",
+      "customerId": "3",
+      "productId": "3",
+      "quantity": 1,
+      "total": 59.99,
+      "status": "Processing",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:21:41.480Z"
+    },
+    {
+      "id": "ORD-021",
+      "customerId": "3",
+      "productId": "2",
+      "quantity": 1,
+      "total": 999,
+      "status": "Delivered",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:21:48.949Z"
+    },
+    {
+      "id": "ORD-022",
+      "customerId": "6",
+      "productId": "7cd2dfff-902d-44a5-8667-c5308cf34ddc",
+      "quantity": 1,
+      "total": 100,
+      "status": "Shipped",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:22:20.780Z"
+    },
+    {
+      "id": "ORD-023",
+      "customerId": "5",
+      "productId": "2",
+      "quantity": 1,
+      "total": 999,
+      "status": "Delivered",
+      "date": "2026-04-30",
+      "createdAt": "2026-04-30T13:22:29.601Z"
+    },
+    {
+      "id": "ORD-024",
+      "customerId": "6f373fff-ff78-481d-8d99-8ed69ede332a",
+      "productId": "b3194321-a42f-4ab0-894e-cc5c82cbc6f9",
+      "quantity": 10,
+      "total": 1000,
+      "status": "Delivered",
+      "date": "2026-05-01",
+      "createdAt": "2026-05-01T10:13:18.838Z"
+    },
+    {
+      "id": "ORD-025",
+      "customerId": "92785d1c-2dd9-433f-962c-0272507f917e",
+      "productId": "fe0c1f1e-e854-4ec2-86c8-67a37092acc1",
+      "quantity": 10,
+      "total": 110,
+      "status": "Delivered",
+      "date": "2026-05-04",
+      "createdAt": "2026-05-04T06:33:00.386Z"
+    }
+  ]
+}
